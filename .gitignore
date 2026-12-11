@@ -1,0 +1,42 @@
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Python environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# macOS files
+.DS_Store
+
+# Datasets
+data/raw/
+data/processed/
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Tableau recovery files
+Project2-Tableau-Recovery-Data/
+*.twbr
+*.hyper
+
+# Model artifacts
+models/
+
+# Generated reports
+reports/
+
+# IDE settings
+.vscode/
+
+# Packaged Tableau workbooks
+*.twbx
